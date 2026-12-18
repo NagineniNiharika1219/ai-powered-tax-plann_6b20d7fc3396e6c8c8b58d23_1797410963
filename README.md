@@ -34,8 +34,8 @@ To simplify tax planning and help users optimize their tax savings through intel
 
 👥 Team Members
 
-Singamreddy Naga Sujani
-Malli Nithin Kumar Reddy 
-Bayanaboina Parvathi
-Gali Nithin
-Anapa Pavan kalyan
+1.Singamreddy Naga Sujani
+2.Mallu Nithin Kumar Reddy 
+3.Bayanaboina Parvathi
+4.Gali Nithin
+5.Anapa Pavan kalyan
